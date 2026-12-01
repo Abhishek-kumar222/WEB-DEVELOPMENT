@@ -19,7 +19,11 @@ const listingSchema = new Schema({
     }
 },
     
-    price: Number,
+    price:{
+        type: Number,
+        reuired: true
+},
+
     location: String,
     country: String
 });
